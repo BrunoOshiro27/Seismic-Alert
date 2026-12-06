@@ -1,12 +1,4 @@
-<!--
-Title: short, imperative, in English. Example: "Add MPU6050 FIFO driver".
-Target branch: `stg` (only release PRs target `main`).
-Delete any section that does not apply, but never the checklists.
--->
-
 ## Summary
-
-<!-- What this PR does and why, in two or three sentences. -->
 
 Closes #
 
