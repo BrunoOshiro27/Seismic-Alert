@@ -1,1 +1,1 @@
-# Sysmic-Alert
+# Seismic-Alert
