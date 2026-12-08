@@ -1,4 +1,4 @@
-# Rust: target, toolchain, `std` / `no_std` and espflash
+# Rust: target, toolchain and espflash
 
 Study notes on how the ESP32-C3 firmware is compiled and why it is kept apart from the rest of the Rust code.
 
@@ -38,10 +38,6 @@ Compiling with `--target riscv32imc-unknown-none-elf` produces a binary that **o
 └──────────────────────────────┘                  └─────────────────┘
    the PC CANNOT run this file
 ```
-
-
-
-**Key point:**
 
 ## espflash and esp-generate
 

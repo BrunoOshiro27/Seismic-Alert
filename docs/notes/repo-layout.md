@@ -65,8 +65,6 @@ Difference from `ai/`:
 - **`analysis/`** produces **knowledge**: plots, numbers, conclusions for the report. It also helps build the training data.
 - **`ai/`** produces **an artifact**: the trained, quantized model that runs inside the firmware.
 
-
 Things to watch later:
 
-1. **Old sensors in the field.** Changing the struct means reflashing the firmware on all 5 sensors. A `version: u8` field in the message lets the server know which format is arriving.
-2. **One format per hop.** From sensor to server, a compact binary format such as **postcard** (works in `no_std` and is much smaller than JSON). From server to `web/`, JSON.
+- **One format per hop.** From sensor to server, a compact binary format such as **postcard** (works in `no_std` and is much smaller than JSON). From server to `web/`, JSON.
