@@ -3,7 +3,7 @@
 Project documentation.
 
 - `project.md`: research question, requirements and architecture (#1)
-- `journal.md`: work log, one entry per session (#5)
+- [journal.md](journal.md): work log, one entry per session
 
 ## Notes
 
