@@ -9,6 +9,6 @@ Project documentation.
 
 Study notes on concepts used in the project:
 
-- [notes/rust-targets-toolchain-std.md](notes/rust-targets-toolchain-std.md): target, toolchain, rustup, `std` / `no_std`, syscalls, espflash, why `firmware/` is outside the Cargo workspace
-- [notes/repo-layout.md](notes/repo-layout.md): what each folder is for, firmware vs server, `quake-alert` as a shared library, message format
+- [notes/rust-targets-toolchain-std.md](notes/rust-targets-toolchain-std.md): what a target is, `riscv32imc-unknown-none-elf` (no FPU), cross-compilation, espflash and esp-generate setup
+- [notes/repo-layout.md](notes/repo-layout.md): what each folder is for, why a monorepo, firmware vs server, `analysis/` vs `ai/`, message format pitfalls
 - [notes/bit-manipulation.md](notes/bit-manipulation.md): bitwise operators, fixed-point math, flags, pitfalls
