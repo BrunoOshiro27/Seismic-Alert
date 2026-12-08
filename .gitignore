@@ -1,4 +1,26 @@
-**/target
-/target
+# Rust
+**/target/
+
+# Python
 __pycache__/
+*.py[cod]
 .venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# KiCad
+*-backups/
+_autosave-*
+*.kicad_prl
+*.lck
+fp-info-cache
+*.bak
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
