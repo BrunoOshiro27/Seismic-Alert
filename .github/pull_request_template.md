@@ -39,7 +39,7 @@ Closes #
 
 ### General
 
-- [ ] Branch is `feature/<task-name>` and targets `stg`.
+- [ ] Branch is `feature/<task-name>` and targets `dev`.
 - [ ] `cargo fmt`, `cargo clippy` and `cargo test` pass locally and in GitHub Actions.
 - [ ] No Wi-Fi passwords, tokens or `.env` files in the diff.
 - [ ] Entry added to `docs/journal.md`.
